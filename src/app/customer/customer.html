@@ -1,0 +1,16 @@
+<h2 class="title">Customer List</h2>
+<p>Customers count: {{ customers.length }}</p>
+
+<div class="customer-container">
+  @for (item of customers; track item.customerId) {
+    <div class="customer-card">
+      <h3>{{ item.customerName }}</h3>
+      <p>Email: {{ item.email }}</p>
+      <p>Phone: {{ item.phoneNumber }}</p>
+    </div>
+  }
+</div>
+
+
+<button routerLink="/customer-service"> Service </button>
+

@@ -1,0 +1,42 @@
+.title {
+  text-align: center;
+  color: #ff4d79;
+  margin-bottom: 20px;
+}
+
+.customer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.customer-card {
+  background: white;
+  width: 220px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.customer-card:hover {
+  transform: translateY(-5px);
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.badge.premium {
+  background: #ff4d79;
+  color: white;
+}
+
+.badge.regular {
+  background: #ddd;
+}

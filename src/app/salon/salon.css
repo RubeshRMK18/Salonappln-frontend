@@ -1,0 +1,52 @@
+/* Container */
+.container {
+  padding: 40px 60px;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #e83e8c;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.salon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+/* Card */
+.salon-card {
+  background: #f7f7f7;
+  border-radius: 18px;
+  padding: 35px 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.salon-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+/* Salon Name */
+.salon-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* Location */
+.salon-location {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff2e63;
+}

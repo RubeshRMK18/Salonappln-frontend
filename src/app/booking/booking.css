@@ -1,0 +1,36 @@
+.title {
+  text-align: center;
+  color: #ff4d79;
+  margin-bottom: 25px;
+}
+
+.booking-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.booking-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+}
+
+.booking-header {
+  font-weight: 600;
+  color: #ff4d79;
+  margin-bottom: 15px;
+}
+
+.booking-body {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}

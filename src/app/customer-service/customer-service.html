@@ -1,0 +1,24 @@
+<h2 class="title">Salon Services</h2>
+
+<form (ngSubmit)="Createservices()">
+<label>Enter Service Name</label>
+<input type="text" name="serviceName" [(ngModel)]="newservice.serviceName">
+<label> Enter Service Price</label>
+<input type="number" name="price" [(ngModel)]="newservice.price" >
+
+<button type="submit">Add Service</button>
+</form>
+
+
+<div class="service-container">
+  @for (item of Servicearr; track item.serviceId) {
+
+    <div class="service-card">
+      <h3>{{item.serviceName}}</h3>
+      <p class="price">
+        {{item.price | currency:'INR'}}
+      </p>
+    </div>
+  }
+</div>
+<button routerLink="/booking"> BookingDetails </button>

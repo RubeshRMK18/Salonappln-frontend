@@ -1,0 +1,41 @@
+<h2 class="title">Customer Booking Details</h2>
+
+<div class="booking-container">
+  @for (item of Bdata.Bookingdata; track item.bookingID) {
+
+    <div class="booking-card">
+
+      <div class="booking-header">
+        Booking ID: {{item.bookingID}}
+      </div>
+
+      <div class="booking-body">
+
+        <div>
+          <h4>Customer</h4>
+          <p>{{item.customer.customerName}}</p>
+          <p>{{item.customer.phoneNumber}}</p>
+        </div>
+
+        <div>
+          <h4>Service</h4>
+          <p>{{item.service.serviceName}}</p>
+          <p>
+            {{item.service.price | currency:'INR':'symbol':'1.0-0'}}
+          </p>
+        </div>
+
+        <div>
+          <h4>Date</h4>
+          <p>{{item.date | date:'longDate'}}</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  }
+</div>
+
+
+<button routerLink="/customer">Customer List </button>

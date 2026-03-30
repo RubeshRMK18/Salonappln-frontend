@@ -1,0 +1,46 @@
+
+
+<div class="page-container">
+
+  <h2 class="page-title">Explore Salons</h2>
+
+  <div class="salon-grid">
+
+    @for (salon of Salonarr; track salon.salonId) {
+
+      <div class="salon-card">
+
+        <div class="salon-header">
+          <h3>{{ salon.salonName }}</h3>
+        </div>
+
+        <div class="salon-body">
+          <p class="location">
+            📍 {{ salon.city }}, {{ salon.country }}
+          </p>
+        </div>
+
+        <div class="salon-footer">
+          <button class="view-btn">
+            View Details
+          </button>
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</div>
+
+<form (ngSubmit)="Createsalon()">
+  <Label>Enter Salon Name</Label>
+  <input type="text" name="salonName" [(ngModel)]="newsalon.salonName">
+  <label> Enter City</label>
+  <input type="text" name="city" [(ngModel)]="newsalon.city" >
+  <label> Enter Country </label>
+  <input type="text" name="country" [(ngModel)]="newsalon.country">
+
+  <button type="submit">Add Salon</button>
+</form>
